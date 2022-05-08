@@ -1,3 +1,3 @@
 Acerca
 * [About](About)
-[Contact](Contact)
+* [Contact](Contact)
