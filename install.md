@@ -6,4 +6,4 @@
 npm install
 ```
 
-```yarn```````
+``yarn``
