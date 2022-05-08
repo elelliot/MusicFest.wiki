@@ -7,7 +7,10 @@ O
 yarn install
 ```
 # 2. gg
-Run ```npm start```
+Run 
+```
+npm start
+```
 
 # 3. hh
 Ver `myFunction` y verificar
