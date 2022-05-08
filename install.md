@@ -1,11 +1,10 @@
 # 1. c
-# 2. gg
-# 3. hh
-
 ```
 npm install
+yarn install
 ```
+# 2. gg
+Run ```npm start```
 
-```
-YARN
-```
+# 3. hh
+`myFunction`
